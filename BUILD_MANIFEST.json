@@ -1,0 +1,11 @@
+{
+  "node": "sath-agent",
+  "repo": "Constellation25/sath-agent",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/sath-agent_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 5,
+  "ts": "2026-12-16T12:58:17Z"
+}
